@@ -1,0 +1,4 @@
+Flask==3.0.0
+opencv-python==4.8.1.78
+fer==22.5.1
+tensorflow==2.10.0

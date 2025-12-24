@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotion Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <!-- Google Fonts for premium typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="gradient-text">Emotion Detector</h1>
+            <p>Real-time AI Facial Expression Recognition</p>
+        </header>
+
+        <main>
+            <div class="video-container glass-effect">
+                <div class="video-wrapper">
+                    <img src="{{ url_for('video_feed') }}" alt="Video Feed" id="videoElement">
+                </div>
+                <div class="controls">
+                    <div class="status-indicator">
+                        <span class="dot"></span> Live
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by OpenCV & FER</p>
+        </footer>
+    </div>
+</body>
+</html>
